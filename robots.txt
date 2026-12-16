@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://houhuabao.github.io/ai-daily/sitemap.xml
